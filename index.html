@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>DriveEase — Next-Gen Car Rental India</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;800&family=Space+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<div class="cursor" id="cur"></div>
+<div class="cursor-f" id="curf"></div>
+<div class="loader" id="loader">
+  <div style="text-align:center">
+    <div class="ld-logo">DRIVEEASE</div>
+    <div class="ld-bar"><div class="ld-fill" id="ldFill"></div></div>
+    <div class="ld-txt">Loading Next-Gen Experience...</div>
+  </div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-logo"><span class="logo-hex">⬡</span><span>DriveEase</span></div>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-link active">Home</a></li>
+    <li><a href="cars.html" class="nav-link">Fleet</a></li>
+    <li><a href="booking.html" class="nav-link">Book</a></li>
+    <li><a href="contact.html" class="nav-link">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="btn-ghost" onclick="location.href='login.html'">Sign In</button>
+    <button class="btn-glow" onclick="location.href='register.html'">Get Started →</button>
+  </div>
+  <div class="hamburger" id="hb"><span></span><span></span><span></span></div>
+</nav>
+<div class="mobile-menu" id="mm">
+  <a href="index.html">Home</a><a href="cars.html">Fleet</a>
+  <a href="booking.html">Book</a><a href="contact.html">Contact</a>
+  <a href="login.html">Sign In</a><a href="register.html">Get Started</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+  <div>
+    <div class="hero-badge"><span class="bdot"></span>India's #1 Next-Gen Car Rental</div>
+    <h1 class="hero-h1">
+      <span>Drive the</span>
+      <span class="gtext">Future</span>
+      <span>Today.</span>
+    </h1>
+    <p class="hero-sub">100+ Premium Verified Cars &bull; Instant Booking &bull; Pan-India Delivery</p>
+    <div class="hero-search">
+      <div class="hsp"><span>📍</span><input placeholder="Pickup City"/></div>
+      <div class="hsp"><span>📅</span><input type="date"/></div>
+      <div class="hsp"><span>📅</span><input type="date"/></div>
+      <button class="btn-search" onclick="location.href='cars.html'">Search →</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-n"><span data-target="500">0</span>+</div><div class="hstat-l">Customers</div></div>
+      <div class="hstat-d"></div>
+      <div class="hstat"><div class="hstat-n"><span data-target="100">0</span>+</div><div class="hstat-l">Cars</div></div>
+      <div class="hstat-d"></div>
+      <div class="hstat"><div class="hstat-n"><span data-target="20">0</span>+</div><div class="hstat-l">Cities</div></div>
+      <div class="hstat-d"></div>
+      <div class="hstat"><div class="hstat-n"><span data-target="49" data-decimal="true">0</span>★</div><div class="hstat-l">Rating</div></div>
+    </div>
+  </div>
+  <div class="hero-right-col">
+    <div class="hero-card" id="hCard">
+      <div class="hc-tag">⚡ FEATURED</div><div class="hc-rating">★ 4.9</div><div style="clear:both"></div>
+      <div class="hc-emoji">🏎️</div>
+      <div class="hc-name">Mercedes AMG GT</div>
+      <div class="hc-type">Luxury &bull; Automatic &bull; 4 Seats</div>
+      <div class="hc-specs"><span class="hc-spec">430 HP</span><span class="hc-spec">0–100 in 4s</span><span class="hc-spec">Climate AC</span></div>
+      <div class="hc-price">₹8,000 <span>/day</span></div>
+      <button class="hc-btn" onclick="location.href='booking.html'">Book Now →</button>
+    </div>
+  </div>
+  <div class="scroll-hint"><div class="scroll-line"></div><span>Scroll to explore</span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap"><div class="marquee-track">
+  <span>🚗 Mercedes-Benz</span><span>🚗 BMW</span><span>🚗 Toyota</span><span>🚗 Hyundai</span><span>🚗 Maruti Suzuki</span><span>🚗 Skoda</span><span>🚗 Tata Motors</span><span>🚗 Mahindra</span><span>🚗 Honda</span><span>🚗 Kia</span><span>🚗 MG Motor</span><span>🚗 Jeep</span>
+  <span>🚗 Mercedes-Benz</span><span>🚗 BMW</span><span>🚗 Toyota</span><span>🚗 Hyundai</span><span>🚗 Maruti Suzuki</span><span>🚗 Skoda</span><span>🚗 Tata Motors</span><span>🚗 Mahindra</span><span>🚗 Honda</span><span>🚗 Kia</span><span>🚗 MG Motor</span><span>🚗 Jeep</span>
+</div></div>
+
+<!-- FLEET -->
+<section class="fleet-sec">
+  <div class="sec-head">
+    <span class="sec-tag dark">OUR FLEET</span>
+    <h2 class="sec-title">Choose Your <span style="background:linear-gradient(90deg,#0099bb,#7c3aed);-webkit-background-clip:text;-webkit-text-fill-color:transparent">Ride</span></h2>
+    <p class="sec-sub">Real Indian &amp; International Cars — All Verified &amp; Insured</p>
+  </div>
+  <div class="fleet-filters">
+    <button class="ff-btn on" onclick="filterFleet('all',this)">All</button>
+    <button class="ff-btn" onclick="filterFleet('sedan',this)">Sedan</button>
+    <button class="ff-btn" onclick="filterFleet('suv',this)">SUV</button>
+    <button class="ff-btn" onclick="filterFleet('luxury',this)">Luxury</button>
+    <button class="ff-btn" onclick="filterFleet('hatch',this)">Hatchback</button>
+    <button class="ff-btn" onclick="filterFleet('ev',this)">⚡ Electric</button>
+  </div>
+  <div class="fleet-grid">
+    <div class="fcard" data-cat="luxury"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=500&q=80" alt="Mercedes" onerror="this.src='https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=500&q=80'"/><div class="fcard-overlay"></div><div class="fcard-badge">Luxury</div></div><div class="fcard-body"><div class="fcard-brand">Mercedes-Benz</div><div class="fcard-name">C-Class 220d</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Diesel</span><span class="fcard-spec">❄️ AC</span></div><div class="fcard-foot"><div class="fcard-price">₹6,000<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="luxury"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500&q=80" alt="BMW"/><div class="fcard-overlay"></div><div class="fcard-badge">Luxury</div></div><div class="fcard-body"><div class="fcard-brand">BMW</div><div class="fcard-name">3 Series 320d</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Diesel</span><span class="fcard-spec">❄️ AC</span></div><div class="fcard-foot"><div class="fcard-price">₹7,000<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="suv"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=500&q=80" alt="Fortuner"/><div class="fcard-overlay"></div><div class="fcard-badge">SUV</div></div><div class="fcard-body"><div class="fcard-brand">Toyota</div><div class="fcard-name">Fortuner 4x4</div><div class="fcard-specs"><span class="fcard-spec">🪑 7</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Diesel</span></div><div class="fcard-foot"><div class="fcard-price">₹4,500<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="suv"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=500&q=80" alt="Creta"/><div class="fcard-overlay"></div><div class="fcard-badge">SUV</div></div><div class="fcard-body"><div class="fcard-brand">Hyundai</div><div class="fcard-name">Creta SX Turbo</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Petrol</span></div><div class="fcard-foot"><div class="fcard-price">₹2,800<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="hatch"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=500&q=80" alt="Baleno"/><div class="fcard-overlay"></div><div class="fcard-badge">Hatchback</div></div><div class="fcard-body"><div class="fcard-brand">Maruti Suzuki</div><div class="fcard-name">Baleno Alpha</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Petrol</span></div><div class="fcard-foot"><div class="fcard-price">₹1,200<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="ev"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=500&q=80" alt="Nexon EV"/><div class="fcard-overlay"></div><div class="fcard-badge ev">⚡ Electric</div></div><div class="fcard-body"><div class="fcard-brand">Tata Motors</div><div class="fcard-name">Nexon EV Max</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚡ Electric</span><span class="fcard-spec">🔋 437km</span></div><div class="fcard-foot"><div class="fcard-price">₹2,500<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="suv"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=500&q=80" alt="XUV700"/><div class="fcard-overlay"></div><div class="fcard-badge">SUV</div></div><div class="fcard-body"><div class="fcard-brand">Mahindra</div><div class="fcard-name">XUV700 AX7</div><div class="fcard-specs"><span class="fcard-spec">🪑 7</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Diesel</span></div><div class="fcard-foot"><div class="fcard-price">₹3,500<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="sedan"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=500&q=80" alt="City"/><div class="fcard-overlay"></div><div class="fcard-badge">Sedan</div></div><div class="fcard-body"><div class="fcard-brand">Honda</div><div class="fcard-name">City ZX CVT</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ CVT</span><span class="fcard-spec">⛽ Petrol</span></div><div class="fcard-foot"><div class="fcard-price">₹1,800<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+    <div class="fcard" data-cat="sedan"><div class="fcard-img"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=500&q=80" alt="Skoda"/><div class="fcard-overlay"></div><div class="fcard-badge">Sedan</div></div><div class="fcard-body"><div class="fcard-brand">Skoda</div><div class="fcard-name">Slavia 1.5 TSI</div><div class="fcard-specs"><span class="fcard-spec">🪑 5</span><span class="fcard-spec">⚙️ Auto</span><span class="fcard-spec">⛽ Petrol</span></div><div class="fcard-foot"><div class="fcard-price">₹2,200<span>/day</span></div><button class="fcard-btn" onclick="location.href='booking.html'">Book →</button></div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:44px">
+    <button class="btn-glow big" onclick="location.href='cars.html'">View Full Fleet →</button>
+  </div>
+</section>
+
+<!-- PAYMENTS -->
+<section class="pay-sec">
+  <div class="sec-head">
+    <span class="sec-tag" style="color:#7c3aed">PAYMENTS</span>
+    <h2 class="sec-title">Pay Your Way</h2>
+    <p class="sec-sub">Indian &amp; International — All Secure &amp; Encrypted 🔒</p>
+  </div>
+  <div class="pay-grid">
+    <div class="pay-card"><div class="pay-icon">📱</div><div class="pay-name">PhonePe</div></div>
+    <div class="pay-card"><div class="pay-icon" style="font-size:22px;font-weight:900;color:#4285f4;line-height:38px">G</div><div class="pay-name">Google Pay</div></div>
+    <div class="pay-card"><div class="pay-icon">₹</div><div class="pay-name">BHIM UPI</div></div>
+    <div class="pay-card"><div class="pay-icon" style="font-size:20px;font-weight:900;color:#003087;line-height:38px">P</div><div class="pay-name">PayPal</div></div>
+    <div class="pay-card"><div class="pay-icon">💳</div><div class="pay-name">Credit Card</div></div>
+    <div class="pay-card"><div class="pay-icon">🏦</div><div class="pay-name">Net Banking</div></div>
+    <div class="pay-card"><div class="pay-icon" style="font-size:18px;font-weight:900;color:#2dd4bf;line-height:38px">R</div><div class="pay-name">Razorpay</div></div>
+    <div class="pay-card"><div class="pay-icon">💵</div><div class="pay-name">Pay at Pickup</div></div>
+  </div>
+  <p style="text-align:center;color:#94a3b8;font-size:12px;margin-top:16px">🔒 256-bit SSL &nbsp;|&nbsp; PCI-DSS Compliant &nbsp;|&nbsp; RBI Approved</p>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-sec">
+  <div class="sec-head">
+    <span class="sec-tag">PROCESS</span>
+    <h2 class="sec-title light">How It <span class="gtext">Works</span></h2>
+    <p class="sec-sub light">Book your ride in under 2 minutes</p>
+  </div>
+  <div class="steps-row">
+    <div class="step-card"><div class="step-num">01</div><div class="step-ico">🔍</div><h3>Choose Car</h3><p>Browse 100+ verified Indian &amp; international cars. Filter by type &amp; price.</p></div>
+    <div class="step-arrow">→</div>
+    <div class="step-card"><div class="step-num">02</div><div class="step-ico">📅</div><h3>Pick Dates</h3><p>Select pickup &amp; return dates. Real-time availability check instantly.</p></div>
+    <div class="step-arrow">→</div>
+    <div class="step-card"><div class="step-num">03</div><div class="step-ico">💳</div><h3>Pay Secure</h3><p>UPI, Card, PayPal, or Cash. Every rupee is 100% encrypted.</p></div>
+    <div class="step-arrow">→</div>
+    <div class="step-card"><div class="step-num">04</div><div class="step-ico">🚗</div><h3>Drive Away</h3><p>Doorstep delivery or nearest hub pickup. Enjoy your ride!</p></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-sec">
+  <h2>Ready to Hit the Road?</h2>
+  <p>Join 500+ happy customers who drive with DriveEase</p>
+  <div class="cta-btns">
+    <button class="btn-glow big" onclick="location.href='cars.html'">Browse Fleet →</button>
+    <button class="btn-ghost big" onclick="location.href='register.html'">Create Free Account</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><div class="footer-logo">⬡ DriveEase</div><p>India's next-gen car rental platform. Drive smarter, live better. 100+ cars, 20+ cities.</p><div class="footer-socials"><span>📘</span><span>📷</span><span>🐦</span><span>▶️</span></div></div>
+    <div class="fc-col"><h4>Links</h4><a href="index.html">Home</a><a href="cars.html">Fleet</a><a href="booking.html">Book Now</a><a href="contact.html">Contact</a></div>
+    <div class="fc-col"><h4>Cars</h4><a href="cars.html">Sedans</a><a href="cars.html">SUVs</a><a href="cars.html">Luxury</a><a href="cars.html">Electric</a></div>
+    <div class="fc-col"><h4>Contact</h4><a href="#">📍 Ludhiana, Punjab</a><a href="#">📞 +91 98765 43210</a><a href="#">✉️ hello@driveease.in</a><a href="#">⏰ 24/7 Support</a></div>
+  </div>
+  <div class="footer-btm"><span>© 2026 DriveEase. All rights reserved. Made with ❤️ in India.</span><span>🔒 SSL Secured &nbsp;|&nbsp; ✅ RBI Approved</span></div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

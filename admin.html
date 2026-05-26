@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Admin Dashboard — DriveEase</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head><body style="cursor:auto">
+<div class="admin-wrap">
+  <div class="admin-side">
+    <div class="admin-side-logo">⬡ DriveEase<br/><span style="font-size:10px;color:rgba(255,255,255,0.3);font-family:'Syne',sans-serif;font-weight:400">Admin Panel</span></div>
+    <ul class="admin-menu">
+      <li><a href="admin.html" class="active">📊 Dashboard</a></li>
+      <li><a href="#">🚗 Manage Fleet</a></li>
+      <li><a href="#">📋 All Bookings</a></li>
+      <li><a href="#">👤 Customers</a></li>
+      <li><a href="#">💳 Payments</a></li>
+      <li><a href="#">📈 Reports</a></li>
+      <li><a href="#">⚙️ Settings</a></li>
+      <li><a href="login.html" style="color:#ef4444!important">🚪 Logout</a></li>
+    </ul>
+  </div>
+  <div class="admin-main">
+    <div class="admin-top">
+      <div class="admin-title">Dashboard</div>
+      <span style="color:#94a3b8;font-size:13px">Welcome back, Admin 👋 &nbsp;&bull;&nbsp; April 2026</span>
+    </div>
+    <div class="stats-row">
+      <div class="stat-box"><span class="stat-ico">🚗</span><div class="stat-num">24</div><div class="stat-lbl">Total Vehicles</div></div>
+      <div class="stat-box"><span class="stat-ico">📋</span><div class="stat-num">142</div><div class="stat-lbl">Total Bookings</div></div>
+      <div class="stat-box"><span class="stat-ico">👤</span><div class="stat-num">89</div><div class="stat-lbl">Customers</div></div>
+      <div class="stat-box"><span class="stat-ico">💰</span><div class="stat-num">₹2.4L</div><div class="stat-lbl">Monthly Revenue</div></div>
+    </div>
+    <div class="tbl-wrap">
+      <div class="tbl-head"><h3>Recent Bookings</h3><a href="#">View All →</a></div>
+      <table class="dtbl">
+        <thead><tr><th>Booking ID</th><th>Customer</th><th>Vehicle</th><th>Pickup</th><th>Return</th><th>Amount</th><th>Payment</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td style="font-family:'Space Mono',monospace;font-size:11px">#DRV-2026-0042</td><td>Rahul Sharma</td><td>Mercedes C-Class</td><td>10 Apr 2026</td><td>13 Apr 2026</td><td>₹21,240</td><td>PhonePe</td><td><span class="badge b-green">Confirmed</span></td></tr>
+          <tr><td style="font-family:'Space Mono',monospace;font-size:11px">#DRV-2026-0041</td><td>Priya Singh</td><td>BMW 3 Series</td><td>09 Apr 2026</td><td>11 Apr 2026</td><td>₹16,520</td><td>Google Pay</td><td><span class="badge b-blue">Active</span></td></tr>
+          <tr><td style="font-family:'Space Mono',monospace;font-size:11px">#DRV-2026-0040</td><td>Amit Kumar</td><td>Hyundai Creta</td><td>08 Apr 2026</td><td>10 Apr 2026</td><td>₹6,608</td><td>BHIM UPI</td><td><span class="badge b-yellow">Pending</span></td></tr>
+          <tr><td style="font-family:'Space Mono',monospace;font-size:11px">#DRV-2026-0039</td><td>Neha Gupta</td><td>Toyota Fortuner</td><td>07 Apr 2026</td><td>09 Apr 2026</td><td>₹10,620</td><td>PayPal</td><td><span class="badge b-green">Completed</span></td></tr>
+          <tr><td style="font-family:'Space Mono',monospace;font-size:11px">#DRV-2026-0038</td><td>Vikram Patel</td><td>Maruti Baleno</td><td>06 Apr 2026</td><td>07 Apr 2026</td><td>₹1,416</td><td>Cash</td><td><span class="badge b-red">Cancelled</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tbl-wrap">
+      <div class="tbl-head"><h3>Fleet Status</h3><a href="#">Manage Fleet →</a></div>
+      <table class="dtbl">
+        <thead><tr><th>Vehicle</th><th>Type</th><th>Reg No.</th><th>Rate/Day</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><b>Mercedes-Benz C-Class</b></td><td>Luxury</td><td style="font-family:'Space Mono',monospace;font-size:11px">MH-01-AB-1234</td><td>₹6,000</td><td><span class="badge b-green">Available</span></td></tr>
+          <tr><td><b>BMW 3 Series</b></td><td>Luxury</td><td style="font-family:'Space Mono',monospace;font-size:11px">DL-08-CD-5678</td><td>₹7,000</td><td><span class="badge b-blue">Rented</span></td></tr>
+          <tr><td><b>Toyota Fortuner</b></td><td>SUV</td><td style="font-family:'Space Mono',monospace;font-size:11px">PB-10-EF-9012</td><td>₹4,500</td><td><span class="badge b-green">Available</span></td></tr>
+          <tr><td><b>Tata Nexon EV</b></td><td>Electric</td><td style="font-family:'Space Mono',monospace;font-size:11px">MH-02-KL-3456</td><td>₹2,500</td><td><span class="badge b-yellow">Maintenance</span></td></tr>
+          <tr><td><b>Mahindra XUV700</b></td><td>SUV</td><td style="font-family:'Space Mono',monospace;font-size:11px">KA-01-GH-7890</td><td>₹3,500</td><td><span class="badge b-blue">Rented</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<script src="js/main.js"></script></body></html>

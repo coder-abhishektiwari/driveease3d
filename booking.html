@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Book a Car — DriveEase</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;800&family=Space+Mono&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head><body style="cursor:auto;background:#f8fafc">
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-logo"><span class="logo-hex">⬡</span><span>DriveEase</span></div>
+  <ul class="nav-links"><li><a href="index.html" class="nav-link">Home</a></li><li><a href="cars.html" class="nav-link">Fleet</a></li><li><a href="booking.html" class="nav-link active">Book</a></li></ul>
+  <div class="nav-actions"><button class="btn-ghost" onclick="location.href='login.html'">Sign In</button><button class="btn-glow" onclick="location.href='register.html'">Register</button></div>
+</nav>
+<div class="booking-wrap">
+  <div class="booking-grid">
+    <div>
+      <div class="bform-title">Book Your Vehicle 🚗</div>
+      <span class="section-lbl">Vehicle &amp; Dates</span>
+      <div class="form-group"><label>Select Car</label>
+        <select onchange="updateCar(this.value)">
+          <option value="6000">Mercedes-Benz C-Class — ₹6,000/day</option>
+          <option value="7000">BMW 3 Series 320d — ₹7,000/day</option>
+          <option value="8000">Mercedes AMG GT — ₹8,000/day</option>
+          <option value="4500">Toyota Fortuner 4x4 — ₹4,500/day</option>
+          <option value="2800">Hyundai Creta SX — ₹2,800/day</option>
+          <option value="3500">Mahindra XUV700 — ₹3,500/day</option>
+          <option value="2200">Skoda Slavia 1.5 TSI — ₹2,200/day</option>
+          <option value="2500">Tata Nexon EV Max — ₹2,500/day</option>
+          <option value="1800">Honda City ZX — ₹1,800/day</option>
+          <option value="1200">Maruti Baleno Alpha — ₹1,200/day</option>
+        </select>
+      </div>
+      <div class="form-grid2">
+        <div class="form-group"><label>Pickup Date</label><input type="date" id="bkPickup" onchange="calcDays()"/></div>
+        <div class="form-group"><label>Return Date</label><input type="date" id="bkReturn" onchange="calcDays()"/></div>
+      </div>
+      <div class="form-group"><label>Pickup Location</label>
+        <select><option>Ludhiana — Main Hub</option><option>Chandigarh Airport</option><option>Amritsar Airport</option><option>Delhi Airport (IGI)</option><option>Mumbai Airport (CSI)</option><option>Bangalore Airport</option><option>Doorstep Delivery (+₹500)</option></select>
+      </div>
+      <span class="section-lbl">Personal Details</span>
+      <div class="form-grid2">
+        <div class="form-group"><label>First Name</label><input type="text" placeholder="Rahul"/></div>
+        <div class="form-group"><label>Last Name</label><input type="text" placeholder="Sharma"/></div>
+      </div>
+      <div class="form-group"><label>Email</label><input type="email" placeholder="rahul@email.com"/></div>
+      <div class="form-group"><label>Phone</label><input type="tel" placeholder="+91 98765 43210"/></div>
+      <div class="form-group"><label>Driving Licence No.</label><input type="text" placeholder="PB-0520-1234567"/></div>
+      <span class="section-lbl">Payment Method</span>
+      <input type="hidden" id="selPay" value="phonepe"/>
+      <div class="pay-opts">
+        <div class="pay-opt sel" data-method="phonepe"><div class="pay-opt-ico">📱</div>PhonePe</div>
+        <div class="pay-opt" data-method="gpay"><div class="pay-opt-ico" style="font-weight:900;color:#4285f4">G</div>Google Pay</div>
+        <div class="pay-opt" data-method="bhim"><div class="pay-opt-ico">₹</div>BHIM UPI</div>
+        <div class="pay-opt" data-method="paypal"><div class="pay-opt-ico" style="font-weight:900;color:#003087">P</div>PayPal</div>
+        <div class="pay-opt" data-method="card"><div class="pay-opt-ico">💳</div>Credit Card</div>
+        <div class="pay-opt" data-method="netbank"><div class="pay-opt-ico">🏦</div>Net Banking</div>
+        <div class="pay-opt" data-method="razorpay"><div class="pay-opt-ico" style="font-weight:900;color:#2dd4bf">R</div>Razorpay</div>
+        <div class="pay-opt" data-method="cash"><div class="pay-opt-ico">💵</div>Pay at Pickup</div>
+      </div>
+      <button class="btn-submit" onclick="confirmBooking(event)">⚡ Confirm Booking</button>
+    </div>
+    <div>
+      <div class="bsum-card">
+        <div class="bsum-title">📋 Booking Summary</div>
+        <div class="bsum-row"><span>Vehicle</span><span id="sumCar">Mercedes C-Class</span></div>
+        <div class="bsum-row"><span>Pickup</span><span id="sumPickup">—</span></div>
+        <div class="bsum-row"><span>Return</span><span id="sumReturn">—</span></div>
+        <div class="bsum-row"><span>Duration</span><span id="sumDays">— days</span></div>
+        <div class="bsum-row"><span>Rate/Day</span><span id="sumRate">₹6,000</span></div>
+        <div class="bsum-row"><span>Subtotal</span><span id="sumSub">₹0</span></div>
+        <div class="bsum-row"><span>GST (18%)</span><span id="sumTax">₹0</span></div>
+        <div class="bsum-total"><span>Total</span><span id="sumTotal">₹0</span></div>
+        <div class="bsum-sec">🔒 256-bit SSL · PCI-DSS Compliant · RBI Approved</div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal-ov" id="bModal">
+  <div class="modal-box">
+    <div class="modal-ico">✅</div>
+    <div class="modal-title">Booking Confirmed!</div>
+    <div class="modal-bid">#DRV-2026-0042</div>
+    <div class="modal-sub">Your vehicle is reserved! Confirmation sent to your email. Our team will call you 1 hour before pickup.</div>
+    <button class="modal-btn" onclick="location.href='index.html'">Back to Home →</button>
+  </div>
+</div>
+<script src="js/main.js"></script>
+</body></html>
